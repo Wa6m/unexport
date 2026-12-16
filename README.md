@@ -19,7 +19,7 @@ my-data/
     └── alice.md         # conversation, with frontmatter + quoted messages
 ```
 
-## Supported today (7)
+## Supported today (8)
 
 | App | What you get | Export to grab |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ my-data/
 
 ## Wanted — pick one and ship it
 
-**Signal · Snapchat · Messenger · Viber · Line · WeChat · TikTok · Reddit · YouTube · Spotify · Apple Health · Strava · Garmin · Fitbit · Kindle · Goodreads · Pocket · Todoist · Trello · Joplin · Evernote · TickTick · Google Tasks · Uber · Steam · Discord · Slack · Teams · Bluesky · Pinterest · Twitch · Substack · Mastodon**
+**Signal · Snapchat · Messenger · Viber · Line · WeChat · TikTok · Reddit · YouTube · Spotify · Apple Health · Strava · Garmin · Fitbit · Goodreads · Pocket · Todoist · Trello · Joplin · Evernote · TickTick · Google Tasks · Uber · Steam · Discord · Slack · Teams · Bluesky · Pinterest · Twitch · Substack · Mastodon**
 
 Missing yours? [Open an issue](https://github.com/Wa6m/unexport/issues) or, better, [add it yourself in an evening](docs/ADD_EXTRACTOR.md).
 
@@ -75,7 +75,7 @@ Open a PR. CI runs in under a minute. If it passes and the fixture is real, it g
 Thanks to everyone who added an app:
 
 <!-- CONTRIBUTORS:START -->
-- [@Alitan999](https://github.com/Alitan999) — Google Maps Timeline extractor
+- [@Alitan999](https://github.com/Alitan999) — Google Maps Timeline, Kindle extractors
 <!-- CONTRIBUTORS:END -->
 
 ## License
