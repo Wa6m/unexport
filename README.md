@@ -4,7 +4,7 @@
 
 Every app lets you "download your data" and every app gives you an unsorted zip of proprietary JSON nobody can read. `unexport` reads those exports and gives you back real files: readable Markdown, consistent frontmatter, a searchable manifest. Everything runs locally. No account, no server, no upload.
 
-I started this after downloading my own exports and realizing I had no way to actually read any of it. I didn't want a closed website to upload my chats to, so I wrote six small extractors for the apps I use and wired them to one CLI. If your app isn't there, each one is one file — that's the whole point of the layout.
+I started this after downloading my own exports and realizing I had no way to actually read any of it. I didn't want a closed website to upload my chats to, so I wrote a handful of small extractors for the apps I use and wired them to one CLI, and contributors have been adding the rest. If your app isn't there, each one is one file — that's the whole point of the layout.
 
 ```bash
 pipx install unexport     # or: pip install unexport
@@ -19,7 +19,7 @@ my-data/
     └── alice.md         # conversation, with frontmatter + quoted messages
 ```
 
-## Supported today (8)
+## Supported today (14)
 
 | App | What you get | Export to grab |
 | --- | --- | --- |
@@ -30,10 +30,17 @@ my-data/
 | **Google Keep** | one `.md` per note, checklists as `- [ ]` | takeout.google.com → Keep → `Takeout/Keep/*.json` |
 | **Instagram** | one `.md` per DM thread, photos/links noted | Accounts Center → Download your information → Messages (JSON) |
 | **X / Twitter** | one `.md` per post, with metrics | Settings → Download an archive → `data/tweets.js` |
+| **Kindle** | one `.md` per book with highlights, from CSV or `My Clippings.txt` | Manage Your Content and Devices → Request My Data |
+| **Spotify** | one `.md` per month of streaming history | Account → Privacy → Download your data → `StreamingHistory_music_*.json` |
+| **YouTube** | one `.md` digest per month of watch history | Takeout → YouTube and YouTube Music → JSON → `watch-history.json` |
+| **Strava** | one `.md` per activity | Settings → My Account → Download your archive → `activities.csv` |
+| **Goodreads** | one `.md` per book with rating, shelves, review, notes | My Books → Import/Export → `goodreads_library_export.csv` |
+| **Reddit** | one `.md` per post and per comment | Settings → Request your data → `posts.csv`, `comments.csv` |
+| **Trello** | one `.md` per card, with board, list, labels, due date, checklists, comments | Board → Menu → Export as JSON |
 
 ## Wanted — pick one and ship it
 
-**Signal · Snapchat · Messenger · Viber · Line · WeChat · TikTok · Reddit · YouTube · Spotify · Apple Health · Strava · Garmin · Fitbit · Goodreads · Pocket · Todoist · Trello · Joplin · Evernote · TickTick · Google Tasks · Uber · Steam · Discord · Slack · Teams · Bluesky · Pinterest · Twitch · Substack · Mastodon**
+**Signal · Snapchat · Messenger · Viber · Line · WeChat · TikTok · Apple Health · Garmin · Fitbit · Pocket · Todoist · Joplin · Evernote · TickTick · Google Tasks · Uber · Steam · Discord · Slack · Teams · Bluesky · Pinterest · Twitch · Substack · Mastodon**
 
 Missing yours? [Open an issue](https://github.com/Wa6m/unexport/issues) or, better, [add it yourself in an evening](docs/ADD_EXTRACTOR.md).
 
@@ -76,6 +83,8 @@ Thanks to everyone who added an app:
 
 <!-- CONTRIBUTORS:START -->
 - [@Alitan999](https://github.com/Alitan999) — Google Maps Timeline, Kindle extractors
+- [@noeljj77](https://github.com/noeljj77) — Goodreads, Reddit, YouTube, Trello, Strava extractors
+- [@Mr-Neutr0n](https://github.com/Mr-Neutr0n) — Spotify extractor
 <!-- CONTRIBUTORS:END -->
 
 ## License
