@@ -1,0 +1,20 @@
+[
+  {
+    "endTime": "2026-01-02 14:22",
+    "artistName": "Example Artist",
+    "trackName": "Made-Up Song",
+    "msPlayed": 201000
+  },
+  {
+    "endTime": "2026-01-03 09:05",
+    "artistName": "Sample Band",
+    "trackName": "Fictional Tune",
+    "msPlayed": 180000
+  },
+  {
+    "endTime": "2026-02-01 20:15",
+    "artistName": "Example Artist",
+    "trackName": "Pretend Track",
+    "msPlayed": 145000
+  }
+]
