@@ -1,0 +1,5 @@
+Activity ID,Activity Date,Activity Name,Activity Type,Activity Description,Elapsed Time,Distance,Max Heart Rate,Relative Effort,Commute,Activity Private Note,Activity Gear,Filename,Athlete Weight,Bike Weight,Elapsed Time,Moving Time,Distance,Max Speed,Average Speed,Elevation Gain,Elevation Loss,Max Heart Rate,Average Heart Rate,Calories,Relative Effort,Commute
+1000000001,"May 12, 2025, 8:54:00 PM",Riverside Test Run,Run,"Easy loop, felt good.
+Second lap was faster.",1430,4.21,171.0,35,false,Try the blue shoes next time.,Example Shoes,activities/1000000001.fit.gz,70.0,,1430.0,1400.0,4210.5,4.8,3.0,35.2,34.8,171.0,148.0,310.0,35.0,0.0
+1000000002,"May 14, 2025, 12:05:09 AM",Pool Practice,Swim,,1500,1000.0,,,false,,,activities/1000000002.fit.gz,70.0,,1500.0,1250.0,1000.0,1.2,0.8,0.0,,,,,,0.0
+1000000003,"May 15, 2025, 6:30:00 AM",Morning Stretch,Yoga,,1800,0.0,,,false,,,,70.0,,1800.0,1800.0,0.0,,,,,,,,,0.0
