@@ -60,6 +60,7 @@ Not into parsers? There are also small CLI/docs issues labelled `good first issu
 unexport list                          # available extractors
 unexport detect <path>                 # which extractor recognises this export
 unexport convert <path> [-o DIR]       # convert (file, folder or zip) to Markdown + JSON
+unexport convert <path> --format json  # write files and print one JSON summary with manifest entries
 unexport convert <path> --dry-run      # preview without writing
 unexport anonymize <path> [-o OUT]     # scrub personal data from text files
 unexport new-extractor <name>          # scaffold a new extractor (in a repo checkout)

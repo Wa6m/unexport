@@ -65,12 +65,22 @@ def _cmd_convert(args: argparse.Namespace) -> int:
         return 1
 
     if args.dry_run:
+        if args.format == "json":
+            rows = [{"source": item.source, "kind": item.kind, "title": item.title} for item in items]
+            print(json.dumps({"written": 0, "out": str(outdir), "items": rows}))
+            return 0
         for item in items:
             print(f"[{item.source}] {item.kind}: {item.title}")
         print(f"\n{len(items)} items would be written to {outdir}")
         return 0
 
     written = write_items(items, outdir)
+    if args.format == "json":
+        with (outdir / "manifest.jsonl").open(encoding="utf-8") as manifest:
+            rows = [json.loads(line) for line in manifest]
+        print(json.dumps({"written": len(written), "out": str(outdir), "items": rows}))
+        return 0
+
     counts: dict[str, int] = {}
     for item in items:
         counts[item.source] = counts.get(item.source, 0) + 1
@@ -220,6 +230,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("path", help="export file, folder, or zip")
     p.add_argument("-o", "--output", default="unexported", help="output folder (default: unexported)")
     p.add_argument("-e", "--extractor", help="force a specific extractor")
+    p.add_argument("--format", choices=("text", "json"), default="text", help="summary format (default: text)")
     p.add_argument("--dry-run", action="store_true", help="list items without writing files")
     p.set_defaults(func=_cmd_convert)
 
